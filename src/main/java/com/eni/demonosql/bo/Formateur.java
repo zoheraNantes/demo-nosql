@@ -21,19 +21,13 @@ public class Formateur {
     @Id
     private String email;
 
-
-
-
-    @Field(name = "last_name")
+   @Field(name = "last_name")
     @Indexed(unique = true)
     private String nom;
 
     @Field(name = "first_name")
     @Indexed(unique = true)
     private String prenom;
-
-    //private String id;
-
 
 
 }

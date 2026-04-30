@@ -2,8 +2,6 @@ package com.eni.demonosql.dal;
 
 
 import com.eni.demonosql.bo.Avis;
-import com.eni.demonosql.bo.Formateur;
-import com.eni.demonosql.bo.Stagiaire;
 import com.eni.demonosql.bo.clefcomposite.Cours;
 import org.springframework.data.mongodb.repository.MongoRepository;
 import org.springframework.data.rest.core.annotation.RepositoryRestResource;
@@ -20,9 +18,9 @@ public interface AvisRepository extends MongoRepository<Avis, String> {
 
     List<Avis> findByNoteCoursLessThan(int note);
 
-    List<Avis> findByStagiaire(Stagiaire stagiaire);
+    List<Avis> findByStagiaireImmatriculation(String immatriculation);
 
-    List<Avis> findByFormateur(Formateur formateur);
+    List<Avis> findByFormateurEmail(String email);
 
     List<Avis> findByCours(Cours cours);
 
