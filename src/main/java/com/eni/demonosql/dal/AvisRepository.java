@@ -6,8 +6,11 @@ import com.eni.demonosql.bo.Formateur;
 import com.eni.demonosql.bo.Stagiaire;
 import com.eni.demonosql.bo.clefcomposite.Cours;
 import org.springframework.data.mongodb.repository.MongoRepository;
+import org.springframework.data.rest.core.annotation.RepositoryRestResource;
 
 import java.util.List;
+
+@RepositoryRestResource(collectionResourceRel = "avis", path = "avis")
 
 public interface AvisRepository extends MongoRepository<Avis, String> {
 
